@@ -1,0 +1,79 @@
+{
+  "profesores": [
+    {
+      "nombre": "Carlos",
+      "apellido": "Martinez",
+      "materias": [
+        {
+          "nombre": "NodeJS desde cero"
+        },
+        {
+          "nombre": "NestJS desde cero"
+        },
+        {
+          "nombre": "Docker desde cero"
+        }
+      ],
+      "id": "1ac6"
+    },
+    {
+      "id": "7527",
+      "nombre": "Leonor",
+      "apellido": "Profe",
+      "materias": [
+        {
+          "nombre": "Lenguaje"
+        },
+        {
+          "nombre": "Filosofia"
+        }
+      ]
+    }
+  ],
+  "alumnos": [
+    {
+      "nombre": "Gustavo",
+      "apellido": "Blanco",
+      "promedio": 8.2,
+      "id": "4c5c"
+    },
+    {
+      "nombre": "Pedro",
+      "apellido": "Gomez",
+      "promedio": 6.5,
+      "id": "4c2b"
+    },
+    {
+      "nombre": "Paola",
+      "apellido": "Guzman",
+      "promedio": 9,
+      "id": "dfa9"
+    },
+    {
+      "id": "efcc",
+      "nombre": "George",
+      "apellido": "Orwell",
+      "promedio": 10
+    }
+  ],
+  "cursos": [
+    {
+      "nombre": "NodeJS desde cero",
+      "duracion": 7,
+      "dificultad": "Intermedia",
+      "id": "61d9"
+    },
+    {
+      "nombre": "NestJS desde cero",
+      "duracion": 5,
+      "dificultad": "Avanzada",
+      "id": "fca0"
+    },
+    {
+      "nombre": "Docker desde cero",
+      "duracion": 2,
+      "dificultad": "Intermedia",
+      "id": "0d19"
+    }
+  ]
+}
